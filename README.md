@@ -24,7 +24,7 @@ The project serves as a complete showcase of utility APIs including encryption, 
 This project uses the **clsUtil** utility library developed separately.
 
 Repository:
-https://github.com/<username>/<repository>
+https://github.com/eng-Abdulhamid/Utilities-Project
 
 The library is included as a project dependency and provides the core implementations used throughout the application.
 
